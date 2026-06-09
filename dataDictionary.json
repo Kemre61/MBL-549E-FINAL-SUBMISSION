@@ -1,0 +1,329 @@
+{
+  "description": "Column-level data dictionary for the selected dataset columns.",
+  "source_dataset": "/content/drive/MyDrive/SPEC TOPICS/TESLIM/Dataset_FINAL.xlsx",
+  "selected_excel_columns": [
+    "B",
+    "C",
+    "E",
+    "G",
+    "N",
+    "S",
+    "T",
+    "U",
+    "V",
+    "W",
+    "Y",
+    "Z",
+    "AA"
+  ],
+  "selected_columns": [
+    {
+      "excel_column": "B",
+      "column_index_zero_based": 1,
+      "column_name": "File"
+    },
+    {
+      "excel_column": "C",
+      "column_index_zero_based": 2,
+      "column_name": "MJ Version"
+    },
+    {
+      "excel_column": "E",
+      "column_index_zero_based": 4,
+      "column_name": "Area"
+    },
+    {
+      "excel_column": "G",
+      "column_index_zero_based": 6,
+      "column_name": "Sub-Region"
+    },
+    {
+      "excel_column": "N",
+      "column_index_zero_based": 13,
+      "column_name": "Image Output Mode"
+    },
+    {
+      "excel_column": "S",
+      "column_index_zero_based": 18,
+      "column_name": "Plan Shape"
+    },
+    {
+      "excel_column": "T",
+      "column_index_zero_based": 19,
+      "column_name": "Storeys"
+    },
+    {
+      "excel_column": "U",
+      "column_index_zero_based": 20,
+      "column_name": "Features"
+    },
+    {
+      "excel_column": "V",
+      "column_index_zero_based": 21,
+      "column_name": "Ground Type"
+    },
+    {
+      "excel_column": "W",
+      "column_index_zero_based": 22,
+      "column_name": "Material 1"
+    },
+    {
+      "excel_column": "Y",
+      "column_index_zero_based": 24,
+      "column_name": "Roof Form"
+    },
+    {
+      "excel_column": "Z",
+      "column_index_zero_based": 25,
+      "column_name": "Roof Material"
+    },
+    {
+      "excel_column": "AA",
+      "column_index_zero_based": 26,
+      "column_name": "Combo_ID"
+    }
+  ],
+  "missing_requested_excel_columns": [],
+  "columns": [
+    {
+      "excel_column": "B",
+      "column_name": "File",
+      "dtype": "object",
+      "non_null_count": 440,
+      "missing_count": 0,
+      "missing_percent": 0.0,
+      "unique_count": 440,
+      "sample_values": [
+        "mj_v8.1_1",
+        "mj_v8.1_2",
+        "mj_v8.1_3",
+        "mj_v8.1_4",
+        "mj_v8.1_5",
+        "mj_v8.1_6",
+        "mj_v8.1_7",
+        "mj_v8.1_8"
+      ],
+      "description": "name of the image"
+    },
+    {
+      "excel_column": "C",
+      "column_name": "MJ Version",
+      "dtype": "object",
+      "non_null_count": 440,
+      "missing_count": 0,
+      "missing_percent": 0.0,
+      "unique_count": 11,
+      "sample_values": [
+        "v8.1",
+        "v7",
+        "v6.1",
+        "v6",
+        "v5.2",
+        "v5.1",
+        "v5",
+        "v4"
+      ],
+      "description": "MJ version image generated"
+    },
+    {
+      "excel_column": "E",
+      "column_name": "Area",
+      "dtype": "object",
+      "non_null_count": 440,
+      "missing_count": 0,
+      "missing_percent": 0.0,
+      "unique_count": 6,
+      "sample_values": [
+        "Europe and Eurasia",
+        "Latin America",
+        "Asia, East and Central",
+        "Sub-Saharan Africa",
+        "Mediterranean and Southwest Asia",
+        "Australasia and Oceania"
+      ],
+      "description": "general area of where the image belongs according to -Encyclopedia of Vernacular Architecture of the World (EVAW) (Oliver 1997)-. The categories in this column may not be 100% accurate."
+    },
+    {
+      "excel_column": "G",
+      "column_name": "Sub-Region",
+      "dtype": "object",
+      "non_null_count": 440,
+      "missing_count": 0,
+      "missing_percent": 0.0,
+      "unique_count": 36,
+      "sample_values": [
+        "Balkans",
+        "Mexico",
+        "Nepal and East Himalayas",
+        "Caribbean Islands",
+        "East Africa",
+        "India, Northeast, and Bangladesh",
+        "India, South and Sri Lanka",
+        "Savanna Grasslands"
+      ],
+      "description": "sub-regions where the image belongs according to -Encyclopedia of Vernacular Architecture of the World (EVAW) (Oliver 1997)-. The categories in this column may not be 100% accurate."
+    },
+    {
+      "excel_column": "N",
+      "column_name": "Image Output Mode",
+      "dtype": "object",
+      "non_null_count": 440,
+      "missing_count": 0,
+      "missing_percent": 0.0,
+      "unique_count": 7,
+      "sample_values": [
+        "Photorealistic",
+        "B/W photo",
+        "Painterly / oil",
+        "AI fantasy",
+        "Watercolour",
+        "3D render",
+        "Stylized digital illustration"
+      ],
+      "description": "the graphical style of the output image"
+    },
+    {
+      "excel_column": "S",
+      "column_name": "Plan Shape",
+      "dtype": "object",
+      "non_null_count": 440,
+      "missing_count": 0,
+      "missing_percent": 0.0,
+      "unique_count": 3,
+      "sample_values": [
+        "rectangular",
+        "square",
+        "circular"
+      ],
+      "description": "the plan form of the buildings"
+    },
+    {
+      "excel_column": "T",
+      "column_name": "Storeys",
+      "dtype": "int64",
+      "non_null_count": 440,
+      "missing_count": 0,
+      "missing_percent": 0.0,
+      "unique_count": 3,
+      "sample_values": [
+        2,
+        1,
+        3
+      ],
+      "description": "number of storeys visible in the buildings"
+    },
+    {
+      "excel_column": "U",
+      "column_name": "Features",
+      "dtype": "object",
+      "non_null_count": 440,
+      "missing_count": 0,
+      "missing_percent": 0.0,
+      "unique_count": 5,
+      "sample_values": [
+        "none",
+        "porch",
+        "veranda",
+        "balcony",
+        "entrance portal"
+      ],
+      "description": "external additions on the buildings"
+    },
+    {
+      "excel_column": "V",
+      "column_name": "Ground Type",
+      "dtype": "object",
+      "non_null_count": 440,
+      "missing_count": 0,
+      "missing_percent": 0.0,
+      "unique_count": 5,
+      "sample_values": [
+        "ground level",
+        "stone plinth",
+        "low stone plinth",
+        "raised stone plinth",
+        "raised on piles"
+      ],
+      "description": "foundation type of the buildings"
+    },
+    {
+      "excel_column": "W",
+      "column_name": "Material 1",
+      "dtype": "object",
+      "non_null_count": 440,
+      "missing_count": 0,
+      "missing_percent": 0.0,
+      "unique_count": 9,
+      "sample_values": [
+        "Rubble stone",
+        "Painted plaster",
+        "Carved timber",
+        "Mud plaster",
+        "Bamboo",
+        "Adobe",
+        "Reed",
+        "Timber — rough"
+      ],
+      "description": "the most dominant material visible on the walls"
+    },
+    {
+      "excel_column": "Y",
+      "column_name": "Roof Form",
+      "dtype": "object",
+      "non_null_count": 440,
+      "missing_count": 0,
+      "missing_percent": 0.0,
+      "unique_count": 8,
+      "sample_values": [
+        "Shed",
+        "Gable — shallow",
+        "Cross Gabled",
+        "Gable — steep",
+        "Conical",
+        "Hip",
+        "Conical— with finial",
+        "Flat"
+      ],
+      "description": "the shape of the roofs"
+    },
+    {
+      "excel_column": "Z",
+      "column_name": "Roof Material",
+      "dtype": "object",
+      "non_null_count": 440,
+      "missing_count": 0,
+      "missing_percent": 0.0,
+      "unique_count": 7,
+      "sample_values": [
+        "Stone slate",
+        "Clay tile",
+        "Wood shingle",
+        "Corrugated iron (CGI)",
+        "Palm thatch",
+        "Grass thatch",
+        "Masonry"
+      ],
+      "description": "the most dominant material visible on the walls"
+    },
+    {
+      "excel_column": "AA",
+      "column_name": "Combo_ID",
+      "dtype": "object",
+      "non_null_count": 440,
+      "missing_count": 0,
+      "missing_percent": 0.0,
+      "unique_count": 290,
+      "sample_values": [
+        "C-001",
+        "C-002",
+        "C-003",
+        "C-004",
+        "C-005",
+        "C-006",
+        "C-007",
+        "C-008"
+      ],
+      "description": "the icon number of the image according to the combinations of selected properties"
+    }
+  ]
+}

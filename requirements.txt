@@ -1,0 +1,81 @@
+# ============================================================
+# Project Requirements
+# Vernacular Architecture Icon Generation + Interactive Map + Data Audit
+# ============================================================
+#
+# This requirements file documents the Python libraries and external tools
+# used across the complete project workflow.
+#
+# Project workflow stages:
+# 1. Three.js procedural icon generation from dataset categories
+# 2. Stable Diffusion / ComfyUI img2img refinement of generated icons
+# 3. Dataset-to-HTML interactive visualization generation
+# 4. Data audit and required submission file generation
+#
+# Note:
+# Python standard library modules such as os, json, pickle, pathlib,
+# datetime, re, time, uuid, random, copy, base64, io, subprocess,
+# shutil, mimetypes, unicodedata, collections, zipfile, struct, zlib,
+# and xml.etree.ElementTree are used in the project but do not need
+# to be installed with pip.
+
+# ============================================================
+# Core data handling
+# Used for reading Excel datasets, selecting project columns,
+# cleaning values, filtering categories, and exporting dataset.pkl.
+# ============================================================
+pandas>=2.0.0
+numpy>=1.24.0
+openpyxl>=3.1.0
+
+# ============================================================
+# Image processing
+# Used for loading, resizing, filtering, preparing, and encoding
+# generated icons and preview images for the HTML visualization.
+# ============================================================
+Pillow>=10.0.0
+
+# ============================================================
+# Stable Diffusion / ComfyUI batch processing
+# Used by comfy_batch_from_json_updated.py to communicate with
+# the local ComfyUI server through its HTTP API.
+# ============================================================
+requests>=2.31.0
+
+# ============================================================
+# Data audit, statistics, and visualization
+# Used for missing data analysis, consistency checks,
+# outlier analysis, distribution plots, summary statistics,
+# repeated data checks, and bias checks.
+# ============================================================
+scipy>=1.10.0
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# ============================================================
+# Notebook / display environment
+# Used for running the workflow in Jupyter / Google Colab and
+# displaying generated HTML previews inside notebooks.
+# ============================================================
+ipython>=8.0.0
+jupyter>=1.0.0
+notebook>=7.0.0
+
+# ============================================================
+# External tools, JavaScript libraries, and runtime environments
+# These are part of the workflow but are not installed through pip.
+# ============================================================
+# - Google Colab: notebook execution environment
+# - Google Drive: dataset, icons, previews, GeoJSON, and HTML storage
+# - Three.js r128 CDN: procedural 3D vernacular icon generation
+# - Google Fonts CDN: typography used in the generated icon matrix HTML
+# - ComfyUI: local Stable Diffusion node-based generation interface
+# - Stable Diffusion checkpoint/model: img2img refinement of Three.js icons
+# - ComfyUI API workflow JSON: generation workflow template for batch processing
+# - prompts.json: maps each input icon / Combo_ID to a positive prompt
+# - D3.js v7 CDN: interactive world map visualization
+# - topojson-client v3 CDN: world land layer conversion for the map
+# - world-atlas v2 CDN: world land geometry used by the map
+# - Python http.server: local preview of the non-standalone HTML project
+# - GitHub: final repository submission
+# - GitHub Pages: website hosting for the interactive HTML project

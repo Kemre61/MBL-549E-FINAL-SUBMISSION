@@ -1,0 +1,11 @@
+{
+    "data_source": "/content/drive/MyDrive/SPEC TOPICS/TESLIM/Dataset_Fınal.xlsx",
+    "category": "AI-Generated images (by Midjourney)",
+    "collection method": "Images created with prompt:Vernacular Architecture collected by hand",
+    "analyse method": "The information about the spesific features of the regions in terms of vernacular architecture obtained from -Encyclopedia of Vernacular Architecture of the World (EVAW) (Oliver 1997)- All images investigated under the knowledge from the encyclopediae manually and utilizing LLM's ",
+    "total_records": 440,
+    "number of total columns": "27",
+    "number of columns used for infographic": "13 (B,C,E,G,N,S,T,U,V,W,Y,Z,AA)",
+    "research_question": "How does the diffusion models illustrates the world in the topic of vernacular architecture, is it biased towards some regions and features?",
+    "editor": "Kenan Emre Yılmaz"
+}
